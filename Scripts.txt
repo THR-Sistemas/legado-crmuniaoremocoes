@@ -1,0 +1,11 @@
+/* Paulo 08/01/2015 - REFAZER TABELA PARA TRABALHAR COM STREAM */
+DROP TABLE CRMGRIDS;
+COMMIT;
+CREATE TABLE CRMGRIDS(
+    CODCOLIGADA      smallint        NOT NULL,
+    IDCRMUSUARIO     smallint       NOT NULL,
+    NOMEGRID         varchar(100)    NOT NULL,
+    LAYOUT           BLOB            NULL,
+    FILTRO           BLOB            NULL
+);
+COMMIT;

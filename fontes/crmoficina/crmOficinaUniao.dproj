@@ -1,0 +1,736 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{EFB53C74-487F-456F-9EE2-32E30931D61E}</ProjectGuid>
+        <ProjectVersion>15.4</ProjectVersion>
+        <FrameworkType>VCL</FrameworkType>
+        <MainSource>crmOficinaUniao.dpr</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Release</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+        <AppType>Application</AppType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Base)'=='true') or '$(Base_Win64)'!=''">
+        <Base_Win64>true</Base_Win64>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <SanitizedProjectName>crmOficinaUniao</SanitizedProjectName>
+        <DCC_Namespace>System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;$(DCC_Namespace)</DCC_Namespace>
+        <Icon_MainIcon>$(BDS)\bin\delphi_PROJECTICON.ico</Icon_MainIcon>
+        <DCC_DcuOutput>.\$(Platform)\$(Config)</DCC_DcuOutput>
+        <DCC_ExeOutput>.\$(Platform)\$(Config)</DCC_ExeOutput>
+        <DCC_E>false</DCC_E>
+        <DCC_N>false</DCC_N>
+        <DCC_S>false</DCC_S>
+        <DCC_F>false</DCC_F>
+        <DCC_K>false</DCC_K>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+        <DCC_UsePackage>frxADO20;JvGlobus;frxe20;JvMM;cxGridRS20;dxPSdxLCLnkRS20;JvManagedThreads;dxSkinOffice2007SilverRS20;dxPScxExtCommonRS20;cxPageControlRS20;FireDACPgDriver;JvCrypt;DBXInterBaseDriver;DataSnapServer;DataSnapCommon;JvNet;dxSkinsdxBarPainterRS20;dxSkinSharpRS20;JvDotNetCtrls;DbxCommonDriver;dxLayoutControlRS20;vclimg;dxSkinSilverRS20;dxSkinsdxNavBarPainterRS20;dbxcds;DatasnapConnectorsFreePascal;JvXPCtrls;dxPSCoreRS20;vcldb;dxSkinOffice2013WhiteRS20;dxSkinMcSkinRS20;CustomIPTransport;dsnap;IndyIPServer;dxSkinCoffeeRS20;dxSkinGlassOceansRS20;IndyCore;dxSkinOffice2010SilverRS20;dxComnRS20;CloudService;dxFlowChartRS20;dxSkinOffice2007PinkRS20;FireDACIBDriver;dxDBXServerModeRS20;cxTreeListdxBarPopupMenuRS20;dxSkinSpringTimeRS20;dxPsPrVwAdvRS20;JvDB;JvRuntimeDesign;dxPScxGridLnkRS20;dxSkiniMaginaryRS20;dxSkinDevExpressDarkStyleRS20;cxSchedulerGridRS20;dxtrmdRS20;fsIBX20;dsnapxml;JclDeveloperTools;FireDACDb2Driver;dxSkinMoneyTwinsRS20;dxSkinOffice2007GreenRS20;dxPScxTLLnkRS20;cxPivotGridOLAPRS20;bindcompfmx;cxPageControldxBarPopupMenuRS20;frx20;vcldbx;FireDACODBCDriver;RESTBackendComponents;dbrtl;FireDACCommon;bindcomp;inetdb;JvPluginSystem;DBXOdbcDriver;JvCmp;vclFireDAC;JvTimeFramework;xmlrtl;cxSpreadSheetRS20;ibxpress;dxPScxSSLnkRS20;dxSkinOffice2007BlackRS20;FireDACCommonDriver;bindengine;vclactnband;soaprtl;dxGDIPlusRS20;bindcompvcl;Jcl;vclie;cxVerticalGridRS20;cxSchedulerRS20;dxSkinBlackRS20;FireDACMSSQLDriver;DBXInformixDriver;dxSkinSummer2008RS20;cxBarEditItemRS20;DataSnapServerMidas;dsnapcon;DBXFirebirdDriver;inet;dxBarRS20;cxDataRS20;dxSkinDarkSideRS20;JvPascalInterpreter;FireDACMySQLDriver;soapmidas;vclx;dxPScxVGridLnkRS20;dxSkinLondonLiquidSkyRS20;dxCoreRS20;DBXSybaseASADriver;RESTComponents;dbexpress;dxPSLnksRS20;JvBDE;IndyIPClient;dxSpellCheckerRS20;dxBarExtItemsRS20;frxIBX20;dxdbtrRS20;FireDACSqliteDriver;FireDACDSDriver;DBXSqliteDriver;fmx;dxSkinVS2010RS20;JvDlgs;IndySystem;dxSkinXmas2008BlueRS20;tethering;inetdbbde;vclib;DataSnapClient;dxTabbedMDIRS20;dxmdsRS20;DataSnapProviderClient;DBXSybaseASEDriver;dxdborRS20;fsBDE20;MetropolisUILiveTile;dxPScxSchedulerLnkRS20;dxSkinCaramelRS20;dxSkinLiquidSkyRS20;vcldsnap;dxSkinDevExpressStyleRS20;fmxFireDAC;cxPivotGridChartRS20;DBXDb2Driver;DBXOracleDriver;dxSkinOffice2010BlueRS20;JvCore;dcldxSkinsCoreRS20;vclribbon;cxExportRS20;dxServerModeRS20;dxSkinscxSchedulerPainterRS20;fmxase;vcl;DBXMSSQLDriver;IndyIPCommon;dxSkinBlueRS20;dxSkinOffice2010BlackRS20;DataSnapFireDAC;FireDACDBXDriver;dxBarExtDBItemsRS20;JvAppFrm;soapserver;dxSkinsdxDLPainterRS20;inetdbxpress;dxADOServerModeRS20;dxSkinBlueprintRS20;dxSkinFoggyRS20;dxSkinSharpPlusRS20;FireDACInfxDriver;cxPivotGridRS20;JvDocking;adortl;frxDB20;JvWizards;dxRibbonRS20;FireDACASADriver;dxSkinHighContrastRS20;JvHMI;dxSkinTheAsphaltWorldRS20;JvBands;fsADO20;dxBarDBNavRS20;dxSkinscxPCPainterRS20;rtl;DbxClientDriver;dxNavBarRS20;dxDockingRS20;JclContainers;dxSkinOffice2007BlueRS20;dxSkinsdxRibbonPainterRS20;frxDBX20;dxSkinValentineRS20;JvSystem;DataSnapNativeClient;svnui;JvControls;IndyProtocols;DBXMySQLDriver;dxPScxCommonRS20;dxSkinSevenClassicRS20;frxBDE20;dxSkinPumpkinRS20;bindcompdbx;JvJans;JvPrintPreview;JvPageComps;JvStdCtrls;JvCustom;dxSkinDarkRoomRS20;FireDACADSDriver;vcltouch;dxSkinStardustRS20;cxEditorsRS20;dxorgcRS20;VclSmp;FireDAC;VCLRESTComponents;dxSkinsCoreRS20;DataSnapConnectors;dxSkinSevenRS20;fsDB20;cxLibraryRS20;fmxobj;JclVcl;fs20;svn;dxSkinLilianRS20;dxSkinWhiteprintRS20;FireDACOracleDriver;fmxdae;dxPScxPivotGridLnkRS20;bdertl;dxThemeRS20;cxTreeListRS20;dxTileControlRS20;FireDACMSAccDriver;DataSnapIndy10ServerTransport;$(DCC_UsePackage)</DCC_UsePackage>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win64)'!=''">
+        <DCC_UsePackage>cxGridRS20;dxPSdxLCLnkRS20;dxSkinOffice2007SilverRS20;dxPScxExtCommonRS20;cxPageControlRS20;FireDACPgDriver;DBXInterBaseDriver;DataSnapServer;DataSnapCommon;dxSkinsdxBarPainterRS20;dxSkinSharpRS20;DbxCommonDriver;dxLayoutControlRS20;vclimg;dxSkinSilverRS20;dxSkinsdxNavBarPainterRS20;dbxcds;DatasnapConnectorsFreePascal;dxPSCoreRS20;vcldb;dxSkinOffice2013WhiteRS20;dxSkinMcSkinRS20;CustomIPTransport;dsnap;IndyIPServer;dxSkinCoffeeRS20;dxSkinGlassOceansRS20;IndyCore;dxSkinOffice2010SilverRS20;dxComnRS20;CloudService;dxFlowChartRS20;dxSkinOffice2007PinkRS20;FireDACIBDriver;dxDBXServerModeRS20;cxTreeListdxBarPopupMenuRS20;dxSkinSpringTimeRS20;dxPsPrVwAdvRS20;dxPScxGridLnkRS20;dxSkiniMaginaryRS20;dxSkinDevExpressDarkStyleRS20;cxSchedulerGridRS20;dxtrmdRS20;dsnapxml;FireDACDb2Driver;dxSkinMoneyTwinsRS20;dxSkinOffice2007GreenRS20;dxPScxTLLnkRS20;cxPivotGridOLAPRS20;bindcompfmx;cxPageControldxBarPopupMenuRS20;FireDACODBCDriver;RESTBackendComponents;dbrtl;FireDACCommon;bindcomp;inetdb;DBXOdbcDriver;vclFireDAC;xmlrtl;cxSpreadSheetRS20;ibxpress;dxPScxSSLnkRS20;dxSkinOffice2007BlackRS20;FireDACCommonDriver;bindengine;vclactnband;soaprtl;dxGDIPlusRS20;bindcompvcl;vclie;cxVerticalGridRS20;cxSchedulerRS20;dxSkinBlackRS20;FireDACMSSQLDriver;DBXInformixDriver;dxSkinSummer2008RS20;cxBarEditItemRS20;DataSnapServerMidas;dsnapcon;DBXFirebirdDriver;inet;dxBarRS20;cxDataRS20;dxSkinDarkSideRS20;FireDACMySQLDriver;soapmidas;vclx;dxPScxVGridLnkRS20;dxSkinLondonLiquidSkyRS20;dxCoreRS20;DBXSybaseASADriver;RESTComponents;dbexpress;dxPSLnksRS20;IndyIPClient;dxSpellCheckerRS20;dxBarExtItemsRS20;dxdbtrRS20;FireDACSqliteDriver;FireDACDSDriver;DBXSqliteDriver;fmx;dxSkinVS2010RS20;IndySystem;dxSkinXmas2008BlueRS20;tethering;vclib;DataSnapClient;dxTabbedMDIRS20;dxmdsRS20;DataSnapProviderClient;DBXSybaseASEDriver;dxdborRS20;MetropolisUILiveTile;dxPScxSchedulerLnkRS20;dxSkinCaramelRS20;dxSkinLiquidSkyRS20;vcldsnap;dxSkinDevExpressStyleRS20;fmxFireDAC;cxPivotGridChartRS20;DBXDb2Driver;DBXOracleDriver;dxSkinOffice2010BlueRS20;vclribbon;cxExportRS20;dxServerModeRS20;dxSkinscxSchedulerPainterRS20;fmxase;vcl;DBXMSSQLDriver;IndyIPCommon;dxSkinBlueRS20;dxSkinOffice2010BlackRS20;DataSnapFireDAC;FireDACDBXDriver;dxBarExtDBItemsRS20;soapserver;dxSkinsdxDLPainterRS20;inetdbxpress;dxADOServerModeRS20;dxSkinBlueprintRS20;dxSkinFoggyRS20;dxSkinSharpPlusRS20;FireDACInfxDriver;cxPivotGridRS20;adortl;dxRibbonRS20;FireDACASADriver;dxSkinHighContrastRS20;dxSkinTheAsphaltWorldRS20;dxBarDBNavRS20;dxSkinscxPCPainterRS20;rtl;DbxClientDriver;dxNavBarRS20;dxDockingRS20;dxSkinOffice2007BlueRS20;dxSkinsdxRibbonPainterRS20;dxSkinValentineRS20;DataSnapNativeClient;IndyProtocols;DBXMySQLDriver;dxPScxCommonRS20;dxSkinSevenClassicRS20;dxSkinPumpkinRS20;bindcompdbx;dxSkinDarkRoomRS20;FireDACADSDriver;vcltouch;dxSkinStardustRS20;cxEditorsRS20;dxorgcRS20;VclSmp;FireDAC;VCLRESTComponents;dxSkinsCoreRS20;DataSnapConnectors;dxSkinSevenRS20;cxLibraryRS20;fmxobj;dxSkinLilianRS20;dxSkinWhiteprintRS20;FireDACOracleDriver;fmxdae;dxPScxPivotGridLnkRS20;dxThemeRS20;cxTreeListRS20;dxTileControlRS20;FireDACMSAccDriver;DataSnapIndy10ServerTransport;$(DCC_UsePackage)</DCC_UsePackage>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+        <DCC_DebugDCUs>true</DCC_DebugDCUs>
+        <DCC_Optimize>false</DCC_Optimize>
+        <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
+        <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
+        <DCC_RemoteDebug>true</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <DCC_MapFile>3</DCC_MapFile>
+        <DCC_DebugInformation>1</DCC_DebugInformation>
+        <DCC_ExeOutput>.\$(Platform)</DCC_ExeOutput>
+        <DCC_DcuOutput>.\$(Platform)\Dcu</DCC_DcuOutput>
+        <Icon_MainIcon>crmOficinaUniao_Icon.ico</Icon_MainIcon>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <DCC_RemoteDebug>false</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+        <DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_DebugInformation>0</DCC_DebugInformation>
+    </PropertyGroup>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="udmPrincipal.pas">
+            <Form>dmPrincipal</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untPrincipal.pas">
+            <Form>frmPrincipal</Form>
+        </DCCReference>
+        <DCCReference Include="untLogin.pas">
+            <Form>frmLogin</Form>
+        </DCCReference>
+        <DCCReference Include="untBase.pas">
+            <Form>frmBase</Form>
+        </DCCReference>
+        <DCCReference Include="untBaseCad.pas">
+            <Form>frmBaseCad</Form>
+        </DCCReference>
+        <DCCReference Include="untBaseConfirmacao.pas">
+            <Form>frmBaseConfirmacao</Form>
+        </DCCReference>
+        <DCCReference Include="untBaseVisao.pas">
+            <Form>frmBaseVisao</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoAcessos.pas">
+            <Form>frmVisaoAcessos</Form>
+        </DCCReference>
+        <DCCReference Include="untParametros.pas">
+            <Form>frmParametros</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoProblema.pas">
+            <Form>frmVisaoProblema</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoProduto.pas">
+            <Form>frmVisaoProduto</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoTipoObjeto.pas">
+            <Form>frmVisaoTipoObjeto</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoObjeto.pas">
+            <Form>frmVisaoObjeto</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoFuncao.pas">
+            <Form>frmVisaoFuncao</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoMaodeObra.pas">
+            <Form>frmVisaoMaodeObra</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoOleo.pas">
+            <Form>frmVisaoOleo</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoLocalEstoque.pas">
+            <Form>frmVisaoLocalEstoque</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoTipoCompartimento.pas">
+            <Form>frmVisaoTipoCompartimento</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoFabricante.pas">
+            <Form>frmVisaoFabricante</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoPlanoManutencao.pas">
+            <Form>frmVisaoPlanoManutencao</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoCombustivel.pas">
+            <Form>frmVisaoCombustivel</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoMarcaPneu.pas">
+            <Form>frmVisaoMarcaPneu</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoTipoPneu.pas">
+            <Form>frmVisaoTipoPneu</Form>
+        </DCCReference>
+        <DCCReference Include="untGeradorRel.pas">
+            <Form>frmGeradorRel</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoDimensaoPneu.pas">
+            <Form>frmVisaoDimensaoPneu</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoTipoAvariaPneu.pas">
+            <Form>frmVisaoTipoAvariaPneu</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoPneu.pas">
+            <Form>frmVisaoPneu</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoEixo.pas">
+            <Form>frmVisaoEixo</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoIndicadorUso.pas">
+            <Form>frmVisaoIndicadorUso</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoOrdemServico.pas">
+            <Form>frmVisaoOrdemServico</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoAbastecimento.pas">
+            <Form>frmVisaoAbastecimento</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoManutencaoPreventiva.pas">
+            <Form>frmVisaoManutencaoPreventiva</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoControlePneu.pas">
+            <Form>frmVisaoControlePneu</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoProdutoLocInfo.pas">
+            <Form>frmVisaoProdutoLocInfo</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoIndicadorPlanoOS.pas">
+            <Form>frmVisaoIndicadorPlanoOS</Form>
+        </DCCReference>
+        <DCCReference Include="untSetaEmpresa.pas">
+            <Form>frmSetaEmpresa</Form>
+        </DCCReference>
+        <DCCReference Include="untTrocaSenha.pas">
+            <Form>frmTrocaSenha</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoPerfil.pas">
+            <Form>frmVisaoPerfil</Form>
+        </DCCReference>
+        <DCCReference Include="untVisaoUsuarios.pas">
+            <Form>frmVisaoUsuarios</Form>
+        </DCCReference>
+        <DCCReference Include="udmAcessos.pas">
+            <Form>dmAcessos</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadAcessos.pas">
+            <Form>frmCadAcessos</Form>
+        </DCCReference>
+        <DCCReference Include="untFuncoes.pas"/>
+        <DCCReference Include="udmParametros.pas">
+            <Form>dmParametros</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmProblema.pas">
+            <Form>dmProblema</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadProblema.pas">
+            <Form>frmCadProblema</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmProduto.pas">
+            <Form>dmProduto</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadProduto.pas">
+            <Form>frmCadProduto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untFiltro.pas">
+            <Form>frmFiltro</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmFiltros.pas">
+            <Form>dmFiltros</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untSelecionaFiltro.pas">
+            <Form>frmSelecionaFiltro</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmTipoObjeto.pas">
+            <Form>dmTipoObjeto</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadTipoObjeto.pas">
+            <Form>frmCadTipoObjeto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmObjeto.pas">
+            <Form>dmObjeto</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadObjeto.pas">
+            <Form>frmCadObjeto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadObjetoCheckList.pas">
+            <Form>frmCadObjetoCheckList</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadObjetoIndicadorUso.pas">
+            <Form>frmCadObjetoIndicadorUso</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmFuncao.pas">
+            <Form>dmFuncao</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadFuncao.pas">
+            <Form>frmCadFuncao</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmMaodeObra.pas">
+            <Form>dmMaodeObra</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadMaodeObra.pas">
+            <Form>frmCadMaodeObra</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmOleo.pas">
+            <Form>dmOleo</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadOleo.pas">
+            <Form>frmCadOleo</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untVisaoModeloObjeto.pas">
+            <Form>frmVisaoModeloObjeto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmModeloObjeto.pas">
+            <Form>dmModeloObjeto</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadModeloObjeto.pas">
+            <Form>frmCadModeloObjeto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmLocalEstoque.pas">
+            <Form>dmLocalEstoque</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadLocalEstoque.pas">
+            <Form>frmCadLocalEstoque</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmTipoCompartimento.pas">
+            <Form>dmTipoCompartimento</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadTipoCompartimento.pas">
+            <Form>frmCadTipoCompartimento</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmFabricante.pas">
+            <Form>dmFabricante</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadFabricante.pas">
+            <Form>frmCadFabricante</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmPlanoManutencao.pas">
+            <Form>dmPlanoManutencao</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadPlanoManutencao.pas">
+            <Form>frmCadPlanoManutencao</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untClonagemPlanoManutencao.pas">
+            <Form>frmClonagemPlanoManutencao</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadPlanoManutencaoProduto.pas">
+            <Form>frmCadPlanoManutencaoProduto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmCombustivel.pas">
+            <Form>dmCombustivel</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadCombustivel.pas">
+            <Form>frmCadCombustivel</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmMarcaPneu.pas">
+            <Form>dmMarcaPneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadMarcaPneu.pas">
+            <Form>frmCadMarcaPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmTipoPneu.pas">
+            <Form>dmTipoPneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadTipoPneu.pas">
+            <Form>frmCadTipoPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmGeradorRelatorios.pas">
+            <Form>dmGeradorRelatorios</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmDimensaoPneu.pas">
+            <Form>dmDimensaoPneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadDimensaoPneu.pas">
+            <Form>frmCadDimensaoPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untVisaoDesenhoPneu.pas">
+            <Form>frmVisaoDesenhoPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmDesenhoPneu.pas">
+            <Form>dmDesenhoPneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadDesenhoPneu.pas">
+            <Form>frmCadDesenhoPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmTipoAvariaPneu.pas">
+            <Form>dmTipoAvariaPneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadTipoAvariaPneu.pas">
+            <Form>frmCadTipoAvariaPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmPneu.pas">
+            <Form>dmPneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadPneu.pas">
+            <Form>frmCadPneu</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmEixo.pas">
+            <Form>dmEixo</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadEixo.pas">
+            <Form>frmCadEixo</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmIndicadorUso.pas">
+            <Form>dmIndicadorUso</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadIndicadorUso.pas">
+            <Form>frmCadIndicadorUso</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmOrdemServico.pas">
+            <Form>dmOrdemServico</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadOrdemServico.pas">
+            <Form>frmCadOrdemServico</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmProdutoLocInfo.pas">
+            <Form>dmProdutoLocInfo</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadOrdemServicoProblema.pas">
+            <Form>frmCadOrdemServicoProblema</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadOrdemServicoProduto.pas">
+            <Form>frmCadOrdemServicoProduto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadOrdemServicoApontamento.pas">
+            <Form>frmCadOrdemServicoApontamento</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untPesquisaObjeto.pas">
+            <Form>frmPesquisaObjeto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untVisaoSaldoEstoqueProduto.pas">
+            <Form>frmVisaoSaldoEstoqueProduto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmSaldoEstoqueProduto.pas">
+            <Form>dmSaldoEstoqueProduto</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmAbastecimento.pas">
+            <Form>dmAbastecimento</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadAbastecimento.pas">
+            <Form>frmCadAbastecimento</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmManutencaoPreventiva.pas">
+            <Form>dmManutencaoPreventiva</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untColunasGrid.pas">
+            <Form>frmColunasGrid</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untGeracaoOSManutencao.pas">
+            <Form>frmGeracaoOSManutencao</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmControlePneu.pas">
+            <Form>dmControlePneu</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmIndicadorPlanoOS.pas">
+            <Form>dmIndicadorPlanoOS</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="uThreadSincronizacao.pas"/>
+        <DCCReference Include="untCadPerfil.pas">
+            <Form>frmCadPerfil</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmPerfil.pas">
+            <Form>dmPerfil</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="udmUsuarios.pas">
+            <Form>dmUsuarios</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadUsuarios.pas">
+            <Form>frmCadUsuarios</Form>
+        </DCCReference>
+        <DCCReference Include="untCadOrdemServicoIndicador.pas">
+            <Form>frmCadOrdemServicoIndicador</Form>
+        </DCCReference>
+        <DCCReference Include="udmClasseOS.pas">
+            <Form>dmClasseOS</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoClasseOS.pas">
+            <Form>frmVisaoClasseOS</Form>
+        </DCCReference>
+        <DCCReference Include="untCadClasseOS.pas">
+            <Form>frmCadClasseOS</Form>
+        </DCCReference>
+        <DCCReference Include="classes\uFLAN.pas"/>
+        <DCCReference Include="untConsultaLancamentos.pas">
+            <Form>frmConsultaLancamentos</Form>
+        </DCCReference>
+        <DCCReference Include="udmEmail.pas">
+            <Form>dmEmail</Form>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="classes\uEmail.pas"/>
+        <DCCReference Include="untVisaoAprovacaoRH.pas">
+            <Form>frmVisaoAprovacaoRH</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmAprovacaoRH.pas">
+            <Form>dmAprovacaoRH</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadAprovacaoRH.pas">
+            <Form>frmCadAprovacaoRH</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untVisaoTicketCar.pas">
+            <Form>frmVisaoTicketCar</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmMotivo.pas">
+            <Form>dmMotivo</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoMotivo.pas">
+            <Form>frmVisaoMotivo</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadMotivo.pas">
+            <Form>frmCadMotivo</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmAcertoDespesa.pas">
+            <Form>dmAcertoDespesa</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoAcertoDespesa.pas">
+            <Form>frmVisaoAcertoDespesa</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadAcertoDespesa.pas">
+            <Form>frmCadAcertoDespesa</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmTipoDespesa.pas">
+            <Form>dmTipoDespesa</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoTipoDespesa.pas">
+            <Form>frmVisaoTipoDespesa</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadTipoDespesa.pas">
+            <Form>frmCadTipoDespesa</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadAcertoDespesaItem.pas">
+            <Form>frmCadAcertoDespesaItem</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="classes\uFLANRATCCU.pas"/>
+        <DCCReference Include="untVisaoTipoRecapagem.pas">
+            <Form>frmVisaoTipoRecapagem</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmTipoRecapagem.pas">
+            <Form>dmTipoRecapagem</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untCadTipoRecapagem.pas">
+            <Form>frmCadTipoRecapagem</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untDadosRecapagem.pas">
+            <Form>frmDadosRecapagem</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmDadosRecapagem.pas">
+            <Form>dmDadosRecapagem</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoImportacoes.pas">
+            <Form>frmVisaoImportacoes</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untFastReportFuncoes.pas"/>
+        <DCCReference Include="untTransferenciaObj.pas">
+            <Form>frmTransferenciaObj</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untVisaoControlePneuDados.pas">
+            <Form>frmVisaoControlePneuDados</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmCoeficiente.pas">
+            <Form>dmCoeficiente</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoCoeficiente.pas">
+            <Form>frmVisaoCoeficiente</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadCoeficiente.pas">
+            <Form>frmCadCoeficiente</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadCoeficienteItens.pas">
+            <Form>frmCadCoeficienteItens</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="udmMan.pas">
+            <Form>dmMan</Form>
+            <FormType>dfm</FormType>
+            <DesignClass>TDataModule</DesignClass>
+        </DCCReference>
+        <DCCReference Include="untVisaoMan.pas">
+            <Form>frmVisaoMan</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadMan.pas">
+            <Form>frmCadMan</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untCadManObjeto.pas">
+            <Form>frmCadManObjeto</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="untControlePneuKM.pas">
+            <Form>frmControlePneuKM</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Delphi.Personality>
+                <Source>
+                    <Source Name="MainSource">crmOficinaUniao.dpr</Source>
+                </Source>
+                <Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\DataExplorerDBXPluginEnt200.bpl">DBExpress Enterprise Data Explorer Integration</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dcloffice2k200.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dclofficexp200.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+                </Excluded_Packages>
+            </Delphi.Personality>
+            <Deployment/>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">False</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>
